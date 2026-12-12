@@ -1,0 +1,78 @@
+RESUMEN DEL PROCESO  2026-12-12 16:26
+Entrada: /home/claude/test/Informe_3.xls
+Tiempo: 271.0 s
+Filas procesadas: 3349   |   Filas omitidas: 0
+Carpetas de factura creadas: 1374
+Consolidado por sede: 1   |   Archivo auditores por sede: 1
+Excel por factura: 1374
+Archivos FEV-RIPS (JSON): 2091
+   - Cápita: 374
+   - Evento contributivo: 564
+   - Evento subsidiado: 6
+   - Evento especial: 1106
+   - Evento sin régimen: 41
+Avisos: 47   |   Errores: 0  (ver hoja LOG)
+Carpeta de salida: /home/claude/test/outr
+
+NIVEL	FACTURA	FILA	MENSAJE
+AVISO			La columna 'numero factura' está repetida; se usa la que tiene datos (columna AV).
+INFO			Tabla 'ATENCIONES' cargada (518 filas) desde /home/claude/in2/consolidado.xlsx, hoja SIESA.
+INFO			Tabla 'MEDICOS' cargada (62 filas) desde este libro, hoja MEDICOS.
+INFO			Tabla 'NT_FOMAG' cargada (1745 filas) desde este libro, hoja NT_FOMAG.
+INFO			Campo extra 'CEDULA MEDICO' (CRUCE con ATENCIONES): completó 488 filas.
+INFO			Campo extra 'CEDULA MEDICO' (CRUCE con ATENCIONES): completó 2 filas.
+INFO			Campo extra 'CODIGODXI' (CRUCE con ATENCIONES): completó 488 filas.
+INFO			Campo extra 'CODIGODXI' (CRUCE con ATENCIONES): completó 2 filas.
+INFO			Campo extra 'NOMBRE MEDICO' (CRUCE con MEDICOS): completó 0 filas.
+INFO			Campo extra 'ESPECIALIDAD' (CRUCE con MEDICOS): completó 0 filas.
+INFO			Campo extra 'REGISTRO MEDICO' (CRUCE con MEDICOS): completó 0 filas.
+INFO			Campo extra 'UNIDAD MIN DISPENSACION' (CRUCE con NT_FOMAG): completó 967 filas.
+INFO			Campo extra 'UNIDAD MIN DISPENSACION' (CRUCE con ATENCIONES): completó 0 filas.
+INFO			Campo extra 'VALOR NT' (CRUCE con NT_FOMAG): completó 967 filas.
+INFO			Campo extra 'NIVEL AUTORIZACION' (CRUCE con NT_FOMAG): completó 965 filas.
+AVISO	SIN_FACTURA_EAS027		Hay filas sin número de factura de UNION TEMPORAL SALUD INTEGRAL MAISFEN; se agrupan en la carpeta 'SIN_FACTURA_EAS027'.
+AVISO	SIN_FACTURA_RES004		Hay filas sin número de factura de FIDEICOMISOS PATRIMONIOS AUTONOMOS FIDUCIARIA LA PREVISOSA SAS; se agrupan en la carpeta 'SIN_FACTURA_RES004'.
+AVISO	SIN_FACTURA_ESS062		Hay filas sin número de factura de ASMET SALUD EPS SAS; se agrupan en la carpeta 'SIN_FACTURA_ESS062'.
+AVISO	700004		La factura tiene filas de cápita (1) y de evento (1); se generan el JSON de cápita y los de evento por separado.
+AVISO	700005		La factura tiene filas de cápita (1) y de evento (1); se generan el JSON de cápita y los de evento por separado.
+AVISO	700006		La factura tiene filas de cápita (1) y de evento (1); se generan el JSON de cápita y los de evento por separado.
+AVISO	700160	162	Paciente CC 24944707 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	700221	223	Paciente CC 27068522 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	700304	306	Paciente CC 4606130 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	700976	978	Paciente CC 10071341 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	700980	982	Paciente CC 24835351 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	700991	993	Paciente CC 4378794 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701008	1010	Paciente CC 10097324 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701011	1013	Paciente CC 31199517 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701012	1014	Paciente CC 10057396 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701025	1027	Paciente CC 29849134 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701043	1045	Paciente CC 24544468 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701048	1050	Paciente CC 24544344 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701052	1054	Paciente CC 4505947 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701059	1061	Paciente CC 29175548 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701062	1064	Paciente CC 10074800 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701068	1070	Paciente CC 4813202 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701077	1079	Paciente CC 42143610 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701080	1082	Paciente CC 24937739 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701099	1101	Paciente CC 30289946 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701101	1103	Paciente CC 1088288978 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701104	1106	Paciente CC 24796130 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701113	1115	Paciente CC 24408994 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701116	1118	Paciente CC 24738101 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701146	1148	Paciente CC 29992541 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	701252	1254	Paciente CC 24472508 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	1403	Paciente CC 24410904 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	1597	Paciente CC 4399322 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2054	Paciente CC 16350701 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2217	Paciente CC 10027496 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2224	Paciente CC 1091202790 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2269	Paciente CC 38863086 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2272	Paciente CC 10086793 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2572	Paciente CC 26331185 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2821	Paciente CC 7539723 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2828	Paciente CC 7509281 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2839	Paciente CC 7525822 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	2994	Paciente CC 42009684 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_RES004	3099	Paciente CC 75083950 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
+AVISO	SIN_FACTURA_ESS062		La factura tiene filas de cápita (523) y de evento (1); se generan el JSON de cápita y los de evento por separado.
+AVISO		3025	Paciente CC 42021466 con tipoUsuario '' sin régimen claro; se guarda en SIN_REGIMEN.
